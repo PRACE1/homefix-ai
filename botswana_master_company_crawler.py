@@ -43,6 +43,9 @@ class BotswanaMasterCompanyCrawler:
         self.visited_urls.add(url)
         time.sleep(0.3) # Fast rate-limit protection
         
+        parsed_url = urllib.parse.urlparse(url)
+        if parsed_url.scheme not in ('http', 'https'):
+            return ""
         req = urllib.request.Request(url, headers=self.headers)
         try:
             with urllib.request.urlopen(req, context=self.ssl_context, timeout=12) as resp:

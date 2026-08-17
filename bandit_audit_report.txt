@@ -1,0 +1,62 @@
+Run started:2026-08-17 00:35:54.872389+00:00
+
+Test results:
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: .\botswana_master_company_crawler.py:51:17
+50	        try:
+51	            with urllib.request.urlopen(req, context=self.ssl_context, timeout=12) as resp:
+52	                return resp.read().decode('utf-8', errors='ignore')
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: .\deep_botswana_company_crawler.py:47:17
+46	        try:
+47	            with urllib.request.urlopen(req, context=self.ssl_context, timeout=15) as resp:
+48	                return resp.read().decode('utf-8', errors='ignore')
+
+--------------------------------------------------
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: .\find_scope_refs.py:26:16
+25	                                break
+26	                except Exception as e:
+27	                    pass
+
+--------------------------------------------------
+>> Issue: [B310:blacklist] Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.
+   Severity: Medium   Confidence: High
+   CWE: CWE-22 (https://cwe.mitre.org/data/definitions/22.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b310-urllib-urlopen
+   Location: .\live_botswana_web_scraper.py:39:17
+38	        try:
+39	            with urllib.request.urlopen(req, context=self.ssl_context, timeout=15) as response:
+40	                return response.read().decode('utf-8', errors='ignore')
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 5509
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 1
+		Medium: 3
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 4
+Files skipped (1):
+	.\spiders\eu_spider.py (syntax error while parsing AST from file)
