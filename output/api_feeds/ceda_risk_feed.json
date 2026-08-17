@@ -1,0 +1,22 @@
+{
+  "entity_id": "BW-PAR-CEDA",
+  "name": "Citizen Entrepreneurial Development Agency",
+  "acronym": "CEDA",
+  "operational_role": "State-Owned Micro & SME Capital Disbursement Conduit",
+  "financial_metrics": {
+    "total_disbursed_bwp": 47700000000.0,
+    "total_recovered_bwp": 44100000.0,
+    "recovery_rate_pct": 0.09,
+    "npl_ratio_pct": 72.4,
+    "mass_write_off_bwp": 511000000.0,
+    "litigation_rate_pct": 24.1,
+    "risk_score": 9.8
+  },
+  "spof_dependency": "Ministry of Finance Direct Budget Allocation",
+  "extraction_vector": "Vendor-side capital capture (Equipment importers, consultancy firms, commercial landlords)",
+  "world_bank_audit_verdict": "Recommends ending direct state lending to MSMEs",
+  "scraper_target_queries": [
+    "ceda AND ('tender award' OR 'disbursement' OR 'litigation')",
+    "ceda loan default court auction gaborone"
+  ]
+}

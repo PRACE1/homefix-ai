@@ -1,0 +1,22 @@
+{
+  "entity_id": "BW-PAR-BITC",
+  "name": "Botswana Investment and Trade Centre",
+  "acronym": "BITC",
+  "operational_role": "Foreign Direct Investment Promotion & Tax Concession Gatekeeper",
+  "financial_metrics": {
+    "total_disbursed_bwp": 450000000.0,
+    "total_recovered_bwp": 0.0,
+    "recovery_rate_pct": 0.0,
+    "npl_ratio_pct": 82.0,
+    "mass_write_off_bwp": 0.0,
+    "litigation_rate_pct": 5.4,
+    "risk_score": 7.1
+  },
+  "spof_dependency": "Special Economic Zone (SEZ) Infrastructure Delays",
+  "extraction_vector": "Tax-break arbitrage: foreign firms extract concessions, deplete local subsidies, and exit post-expiry",
+  "world_bank_audit_verdict": "Critical of tax-holiday distortions with low local employment transfer",
+  "scraper_target_queries": [
+    "bitc fdi pledge non completion botswana",
+    "sez tax holiday exit botswana"
+  ]
+}

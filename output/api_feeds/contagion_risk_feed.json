@@ -1,0 +1,47 @@
+[
+  {
+    "entity_id": "BW-VEN-001",
+    "entity_name": "Apex Medical Suppliers Proprietary Limited",
+    "systemic_importance_index": 8.9,
+    "cascade_depth": 3,
+    "vulnerability_vectors": [
+      "single_source_supplier",
+      "high_fx_exposure",
+      "state_payment_delay"
+    ],
+    "downstream_subcontractors": [
+      {
+        "subcontractor_id": "BW-SUB-101",
+        "subcontractor_name": "Gaborone Cold Chain Haulage (Pty) Ltd",
+        "dependency_type": "SOLE_LOGISTICS_PROVIDER",
+        "exposure_amount_bwp": 4200000.0
+      },
+      {
+        "subcontractor_id": "BW-SUB-102",
+        "subcontractor_name": "Kalahari Biomedical Diagnostics",
+        "dependency_type": "LAB_EQUIPMENT_MAINTAINER",
+        "exposure_amount_bwp": 1800000.0
+      }
+    ],
+    "contagion_risk_level": "CRITICAL"
+  },
+  {
+    "entity_id": "BW-VEN-002",
+    "entity_name": "Pula Energy Holdings Proprietary Limited",
+    "systemic_importance_index": 7.4,
+    "cascade_depth": 2,
+    "vulnerability_vectors": [
+      "high_leverage",
+      "delayed_tender_milestone"
+    ],
+    "downstream_subcontractors": [
+      {
+        "subcontractor_id": "BW-SUB-201",
+        "subcontractor_name": "Shashe Civil Engineering Works",
+        "dependency_type": "CIVIL_WORKS_CONTRACTOR",
+        "exposure_amount_bwp": 12500000.0
+      }
+    ],
+    "contagion_risk_level": "HIGH"
+  }
+]

@@ -1,0 +1,33 @@
+Total Rows: 483
+Columns: ['name', 'url', 'domain', 'region', 'source', 'industry', 'stage', 'description', 'energy_threat_score', 'energy_category', 'energy_signals', 'hardpoint_score', 'website', 'founders', 'scraped_at']
+Missing Data: {'name': 0, 'url': 0, 'domain': 2, 'region': 0, 'source': 0, 'industry': 0, 'stage': 0, 'description': 1, 'energy_threat_score': 0, 'energy_category': 0, 'energy_signals': 0, 'hardpoint_score': 483, 'website': 1, 'founders': 483, 'scraped_at': 0}
+Category Distribution:
+energy_category
+hard_tech     378
+ai_energy      45
+grid           37
+nuclear        17
+carbon          3
+clean_tech      2
+storage         1
+Stage Distribution:
+stage
+Summer 2026    52
+Winter 2022    35
+Summer 2024    31
+Summer 2019    21
+Winter 2021    20
+Summer 2021    20
+Winter 2025    19
+Winter 2019    17
+Summer 2023    17
+Winter 2020    16
+Score Distribution:
+count    483.000000
+mean      46.291925
+std       18.274068
+min       16.000000
+25%       35.000000
+50%       41.000000
+75%       56.000000
+max      100.000000

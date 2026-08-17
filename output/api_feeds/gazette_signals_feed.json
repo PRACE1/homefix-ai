@@ -1,0 +1,44 @@
+[
+  {
+    "signal_type": "LIQUIDATION_NOTICE",
+    "gazette_reference": "Gazette Vol LXII No. 42",
+    "matched_text": "In the matter of the liquidation of Pula Construction Logistics ",
+    "entities_extracted": [
+      "Pula Construction Logistics"
+    ],
+    "line_number": 4,
+    "context_snippet": "In the matter of the liquidation of Pula Construction Logistics (Pty) Ltd."
+  },
+  {
+    "signal_type": "COMPANY_DEREGISTRATION",
+    "gazette_reference": "Gazette Vol LXII No. 42",
+    "matched_text": "Notice of intention to strike off Kalahari Freight Systems Ltd from the register",
+    "entities_extracted": [
+      "Kalahari Freight Systems Ltd"
+    ],
+    "line_number": 7,
+    "context_snippet": "Notice of intention to strike off Kalahari Freight Systems Ltd from the register under Section 312 of CIPA Act."
+  },
+  {
+    "signal_type": "TENDER_AWARD",
+    "gazette_reference": "Gazette Vol LXII No. 42",
+    "matched_text": "Award of tender No. MWO-2024/091 to Apex Medical Suppliers Proprietary Limited for amount BWP 14",
+    "entities_extracted": [
+      "MWO-2024/091",
+      "Apex Medical Suppliers Proprietary Limited for amount BWP 14"
+    ],
+    "line_number": 9,
+    "context_snippet": "Award of tender No. MWO-2024/091 to Apex Medical Suppliers Proprietary Limited for amount BWP 14,500,000."
+  },
+  {
+    "signal_type": "MORTGAGE_BOND_REGISTER",
+    "gazette_reference": "Gazette Vol LXII No. 42",
+    "matched_text": "Hypothecation of property by Bushman Safaris Ltd in favour of First National Bank Botswana",
+    "entities_extracted": [
+      "Bushman Safaris Ltd",
+      "First National Bank Botswana"
+    ],
+    "line_number": 11,
+    "context_snippet": "Hypothecation of property by Bushman Safaris Ltd in favour of First National Bank Botswana."
+  }
+]

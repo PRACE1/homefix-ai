@@ -1,0 +1,22 @@
+{
+  "entity_id": "BW-PAR-BPOPF",
+  "name": "Botswana Public Officers Pension Fund",
+  "acronym": "BPOPF",
+  "operational_role": "Sovereign Asset & Pension Capital Custodian (60% GDP)",
+  "financial_metrics": {
+    "total_disbursed_bwp": 90000000000.0,
+    "total_recovered_bwp": 0.0,
+    "recovery_rate_pct": 0.0,
+    "npl_ratio_pct": 15.2,
+    "mass_write_off_bwp": 200000000.0,
+    "litigation_rate_pct": 12.0,
+    "risk_score": 6.2
+  },
+  "spof_dependency": "Foreign Asset Manager Mandate Dependency",
+  "extraction_vector": "60%+ capital export to South African / International Asset Managers; management fee leakage",
+  "world_bank_audit_verdict": "Demands strict domestic capital deployment enforcement",
+  "scraper_target_queries": [
+    "bpopf asset allocation south africa mandate",
+    "bpopf property portfolio impairment"
+  ]
+}

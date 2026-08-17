@@ -1,0 +1,43 @@
+{
+  "query_name": "Pula Energy Holdngs Pty",
+  "cleaned_query": "pula energy holdngs",
+  "match_count": 2,
+  "top_match": {
+    "source_database": "PPADB_TENDERS",
+    "matched_name": "Pula Energy Holdings Proprietary Limited",
+    "raw_record": {
+      "company_name": "Pula Energy Holdings Proprietary Limited",
+      "tender_id": "PPADB-2024-091",
+      "value_bwp": 45000000
+    },
+    "similarity_score": 0.9158,
+    "levenshtein_distance": 8
+  },
+  "all_matches": [
+    {
+      "source_database": "PPADB_TENDERS",
+      "matched_name": "Pula Energy Holdings Proprietary Limited",
+      "raw_record": {
+        "company_name": "Pula Energy Holdings Proprietary Limited",
+        "tender_id": "PPADB-2024-091",
+        "value_bwp": 45000000
+      },
+      "similarity_score": 0.9158,
+      "levenshtein_distance": 8
+    },
+    {
+      "source_database": "SA_CIPC",
+      "matched_name": "Pula Energy Holdings SA",
+      "raw_record": {
+        "company_name": "Pula Energy Holdings SA",
+        "cipc_reg": "2019/884129/07",
+        "directors": [
+          "M. Smith",
+          "J. Phiri"
+        ]
+      },
+      "similarity_score": 0.9158,
+      "levenshtein_distance": 8
+    }
+  ]
+}

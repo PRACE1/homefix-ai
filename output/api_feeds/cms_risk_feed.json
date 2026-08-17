@@ -1,0 +1,22 @@
+{
+  "entity_id": "BW-PAR-CMS",
+  "name": "Central Medical Stores",
+  "acronym": "CMS",
+  "operational_role": "National Healthcare Procurement & Distribution Monopoly",
+  "financial_metrics": {
+    "total_disbursed_bwp": 1800000000.0,
+    "total_recovered_bwp": 0.0,
+    "recovery_rate_pct": 0.0,
+    "npl_ratio_pct": 28.0,
+    "mass_write_off_bwp": 150000000.0,
+    "litigation_rate_pct": 31.2,
+    "risk_score": 9.1
+  },
+  "spof_dependency": "Single-warehouse distribution in Gaborone + SA Distributor Import Dependence",
+  "extraction_vector": "Middleman markup via SA pharmaceutical distributors and sole-source emergency procurement",
+  "world_bank_audit_verdict": "Flags supply chain opacity and sole-source procurement risks",
+  "scraper_target_queries": [
+    "central medical stores tender dispute gaborone",
+    "botswana ministry of health drug stockout emergency tender"
+  ]
+}

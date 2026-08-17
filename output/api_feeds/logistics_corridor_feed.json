@@ -1,0 +1,64 @@
+[
+  {
+    "route_id": "ROUTE-BW-SA-01",
+    "origin_hub": "Durban Port / City Deep, South Africa",
+    "destination_hub": "Gaborone Industrial Sites, Botswana",
+    "primary_border_chokepoint": {
+      "border_id": "BW-BRD-TLOKWENG",
+      "port_name": "Tlokweng / Kopfontein Border Post",
+      "primary_corridor": "North-South Trade Corridor",
+      "daily_truck_volume": 620,
+      "avg_customs_clearance_hours": 14.2,
+      "operational_status": "CONGESTED",
+      "risk_rating": "HIGH"
+    },
+    "transit_dependency_score": 0.88,
+    "alternative_route_available": true,
+    "vulnerable_sectors": [
+      "RETAIL",
+      "FAST_MOVING_CONSUMER_GOODS",
+      "CONSTRUCTION"
+    ]
+  },
+  {
+    "route_id": "ROUTE-BW-NAM-02",
+    "origin_hub": "Walvis Bay Port, Namibia",
+    "destination_hub": "Gaborone West Industrial, Botswana",
+    "primary_border_chokepoint": {
+      "border_id": "BW-BRD-MAMUNO",
+      "port_name": "Mamuno One-Stop Border Post",
+      "primary_corridor": "Trans-Kalahari Logistics Corridor",
+      "daily_truck_volume": 210,
+      "avg_customs_clearance_hours": 6.5,
+      "operational_status": "OPERATIONAL",
+      "risk_rating": "LOW"
+    },
+    "transit_dependency_score": 0.42,
+    "alternative_route_available": true,
+    "vulnerable_sectors": [
+      "COPPER_EXPORT",
+      "MINING_EQUIPMENT"
+    ]
+  },
+  {
+    "route_id": "ROUTE-BW-ZAM-03",
+    "origin_hub": "Copperbelt / Lusaka, Zambia",
+    "destination_hub": "Kazungula Bridge Depot, Botswana",
+    "primary_border_chokepoint": {
+      "border_id": "BW-BRD-KAZUNGULA",
+      "port_name": "Kazungula Bridge OSBP",
+      "primary_corridor": "Zambezi Trade Corridor",
+      "daily_truck_volume": 380,
+      "avg_customs_clearance_hours": 9.0,
+      "operational_status": "OPERATIONAL",
+      "risk_rating": "MEDIUM"
+    },
+    "transit_dependency_score": 0.75,
+    "alternative_route_available": false,
+    "vulnerable_sectors": [
+      "FUEL_TRANSIT",
+      "MINERAL_TRANSIT",
+      "AGRICULTURE"
+    ]
+  }
+]

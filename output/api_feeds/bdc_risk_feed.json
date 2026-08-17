@@ -1,0 +1,22 @@
+{
+  "entity_id": "BW-PAR-BDC",
+  "name": "Botswana Development Corporation",
+  "acronym": "BDC",
+  "operational_role": "State Industrial & Equity Investment Vehicle",
+  "financial_metrics": {
+    "total_disbursed_bwp": 5200000000.0,
+    "total_recovered_bwp": 850000000.0,
+    "recovery_rate_pct": 16.3,
+    "npl_ratio_pct": 45.0,
+    "mass_write_off_bwp": 350000000.0,
+    "litigation_rate_pct": 18.5,
+    "risk_score": 8.4
+  },
+  "spof_dependency": "Diamond Revenue Windfall Transfers",
+  "extraction_vector": "Offshore joint-venture equity capital leakage & failed greenfield industrial projects",
+  "world_bank_audit_verdict": "Advises divestment from non-performing commercial assets",
+  "scraper_target_queries": [
+    "bdc joint venture liquidation botswana",
+    "botswana development corporation equity impairment"
+  ]
+}

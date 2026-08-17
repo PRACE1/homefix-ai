@@ -1,0 +1,2772 @@
+{
+  "graph_metadata": {
+    "country": "Botswana",
+    "total_companies_mapped": 69,
+    "total_nodes": 276,
+    "total_edges": 207
+  },
+  "nodes": [
+    {
+      "id": "BW-COMP-80995",
+      "label": "ACADEMY OF TODDLERS PRE-SCHOOL",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-37485",
+      "label": "BOTSWANA INTERNATIONAL UNIVERSITY",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-64841",
+      "label": "DEPARTMENT OF BASIC EDUCATION Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-11053",
+      "label": "DEPARTMENT OF EDUCATIONAL PLANNING &#038; RESEARCH Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-36012",
+      "label": "LEGAE ACADEMY Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-91143",
+      "label": "ADULT BASIC EDUCATION PROGRAMME (ABEP)",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-84183",
+      "label": "MINISTRY OF BASIC EDUCATION &#8211; DEPARTMENT OF SPECIAL SUPPORT SERVICES Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-44027",
+      "label": "BA ISAGO UNIVERSITY COLLEGE",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-30646",
+      "label": "IMPERIAL SCHOOL OF BUSINESS &#038; SCIENCE Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-17072",
+      "label": "BOTSWANA EDUCATION HUB",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-53258",
+      "label": "BAKWENA ITEKENG STUDY GROUP",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-23705",
+      "label": "DEPARTMENT OF CURRICULUM DEVELOPMENT &#038; EVALUATION",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Educational Services"
+    },
+    {
+      "id": "HUB-73977",
+      "label": "Johannesburg Publishing & Educational Distros",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / UK"
+    },
+    {
+      "id": "BRD-47794",
+      "label": "Tlokweng",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "Gaborone-Gauteng Corridor"
+    },
+    {
+      "id": "BUYER-13415",
+      "label": "Ministry of Education, Private Schools, University of Botswana",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-66051",
+      "label": "BABIRWA BRICKS (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-36112",
+      "label": "BRICK CORP (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-34576",
+      "label": "BOROLONG BRICK YARD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-33896",
+      "label": "CEMENTATION (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-51998",
+      "label": "MEGA BRICK Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-49723",
+      "label": "DITS ENTERPRISES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-97183",
+      "label": "GOLDHILL INDUSTRIES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-3797",
+      "label": "BRICKBUILD (PTY) LTD T/A PANDA Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-81640",
+      "label": "BASE CONSTRUCTIONS",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-54784",
+      "label": "GABANE BRICKMAKER",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-2058",
+      "label": "G S D PRODUCTS",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Brick Manufacturers Suppliers"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-25860",
+      "label": "FOODS BOTSWANA (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-31203",
+      "label": "XAVEL (PTY) LTD Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-43561",
+      "label": "RATAN FOODS",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-21976",
+      "label": "CATERPLUS BOTSWANA (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-95404",
+      "label": "KUTLWANO AGENCIES (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-3594",
+      "label": "RATAN FOODS (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-38375",
+      "label": "FORD FOOD BOTSWANA",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-79957",
+      "label": "NUTRITIONAL PRODUCTS (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-95404",
+      "label": "KUTLWANO AGENCIES (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-77322",
+      "label": "FOODCORP BOTSWANA",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Food Manufacturers Distributors"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-42213",
+      "label": "GEOTECHNICAL CONSULTING SERVICES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-63533",
+      "label": "IMPALA BOREHOLE DRILLING Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-75730",
+      "label": "B &#038; M DRILLING SOLUTION (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-67669",
+      "label": "STEWARTS &#038; LLOYDS BOTSWANA (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-75340",
+      "label": "GRAND MILLENIUM INVESTMENT (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-30542",
+      "label": "METSI DRILLING COMPANY (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-88088",
+      "label": "C G C (BOTSWANA)",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-10590",
+      "label": "G D C (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Borehole Drilling"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-51541",
+      "label": "SCARAB MARKETING",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-49670",
+      "label": "THE LEARNING CENTRE (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-46739",
+      "label": "RELIANCE OFFICE SUPPLIES (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-23041",
+      "label": "GROSS OFFICE MACHINES &#038; SUPPLIES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-79885",
+      "label": "SCHOOL &#038; OFFICE SUPPLIES (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-34152",
+      "label": "MEDIA TECH AND OFFICE SUPPLIES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-87748",
+      "label": "STAR OFFICE SUPPLIES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-98552",
+      "label": "CANON OFFICE AUTOMATION Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Office Consumables Supplies"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-72911",
+      "label": "HOLLARD INSURANCE BOTSWANA Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Insurance"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-76777",
+      "label": "ALPHA DIRECT INSURANCE",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Insurance"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-71395",
+      "label": "MINET BOTSWANA Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Insurance"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-91777",
+      "label": "BOB CITY BUILDING SUPPLIES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-1572",
+      "label": "AKRON TRADING",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-12048",
+      "label": "BUILDERS MERCHANTS BOTSWANA",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-72395",
+      "label": "NATA TIMBER INDUSTRIES Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-29499",
+      "label": "HASKINS J &#038; SONS Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-71227",
+      "label": "BUILDERS WAREHOUSE",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-12048",
+      "label": "BUILDERS MERCHANTS BOTSWANA",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-75842",
+      "label": "BUILDERS MERCHANTS BOTSWANA (PTY) LTD",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-4650",
+      "label": "BUILD KWIK",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-12048",
+      "label": "BUILDERS MERCHANTS BOTSWANA",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Building Materials Supplies"
+    },
+    {
+      "id": "HUB-68460",
+      "label": "Pretoria / Rustenburg Cement & Steel Mills (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa / Zambia"
+    },
+    {
+      "id": "BRD-9089",
+      "label": "Tlokweng / Ramatlabama",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Industrial Corridor"
+    },
+    {
+      "id": "BUYER-29917",
+      "label": "PPADB Civil Infrastructure Tenders, Commercial Property Developers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-67723",
+      "label": "MASSYN MOVES",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Furniture Removals"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-17219",
+      "label": "FRASERS INTERNATIONAL REMOVALS",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Furniture Removals"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-51260",
+      "label": "AGS WORLDWIDE MOVERS BOTSWANA Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Furniture Removals"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-76642",
+      "label": "A G S FRASERS INTERNATIONAL REMOVALS",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Furniture Removals"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-45919",
+      "label": "CROWN WORLDWIDE BOTSWANA",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Furniture Removals"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-96444",
+      "label": "DEXTER INTERNATIONAL REMOVALS &#038; TRUCK HIRE",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Furniture Removals"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    },
+    {
+      "id": "BW-COMP-53367",
+      "label": "MR MOVE WORLDWIDE BOTSWANA Claimed",
+      "type": "DOMESTIC_COMPANY",
+      "category": "Furniture Removals"
+    },
+    {
+      "id": "HUB-52771",
+      "label": "Gauteng Industrial Hub (SA)",
+      "type": "UPSTREAM_ORIGIN_HUB",
+      "country": "South Africa"
+    },
+    {
+      "id": "BRD-54842",
+      "label": "Tlokweng / Kopfontein OSBP",
+      "type": "BORDER_CHOKEPOINT",
+      "corridor": "North-South Trade Corridor"
+    },
+    {
+      "id": "BUYER-48181",
+      "label": "Domestic Botswana SME & Retail Consumers",
+      "type": "DOWNSTREAM_BUYER_NETWORK"
+    }
+  ],
+  "edges": [
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-80995",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-80995",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-37485",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-37485",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-64841",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-64841",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-11053",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-11053",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-36012",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-36012",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-91143",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-91143",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-84183",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-84183",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-44027",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-44027",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-30646",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-30646",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-17072",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-17072",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-53258",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-53258",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-73977",
+      "target": "BRD-47794",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Standard Express Freight"
+    },
+    {
+      "source": "BRD-47794",
+      "target": "BW-COMP-23705",
+      "relationship": "CLEARANCE_TO",
+      "risk": "LOW"
+    },
+    {
+      "source": "BW-COMP-23705",
+      "target": "BUYER-13415",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-66051",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-66051",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-36112",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-36112",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-34576",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-34576",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-33896",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-33896",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-51998",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-51998",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-49723",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-49723",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-97183",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-97183",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-3797",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-3797",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-81640",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-81640",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-54784",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-54784",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-2058",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-2058",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-25860",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-25860",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-31203",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-31203",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-43561",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-43561",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-21976",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-21976",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-95404",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-95404",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-3594",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-3594",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-38375",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-38375",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-79957",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-79957",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-95404",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-95404",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-77322",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-77322",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-42213",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-42213",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-63533",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-63533",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-75730",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-75730",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-67669",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-67669",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-75340",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-75340",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-30542",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-30542",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-88088",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-88088",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-10590",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-10590",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-51541",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-51541",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-49670",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-49670",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-46739",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-46739",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-23041",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-23041",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-79885",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-79885",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-34152",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-34152",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-87748",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-87748",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-98552",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-98552",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-72911",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-72911",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-76777",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-76777",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-71395",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-71395",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-91777",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-91777",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-1572",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-1572",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-12048",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-12048",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-72395",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-72395",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-29499",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-29499",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-71227",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-71227",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-12048",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-12048",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-75842",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-75842",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-4650",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-4650",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-68460",
+      "target": "BRD-9089",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Heavy Flatbed Road Freight & Rail Cargo"
+    },
+    {
+      "source": "BRD-9089",
+      "target": "BW-COMP-12048",
+      "relationship": "CLEARANCE_TO",
+      "risk": "HIGH"
+    },
+    {
+      "source": "BW-COMP-12048",
+      "target": "BUYER-29917",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-67723",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-67723",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-17219",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-17219",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-51260",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-51260",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-76642",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-76642",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-45919",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-45919",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-96444",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-96444",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    },
+    {
+      "source": "HUB-52771",
+      "target": "BRD-54842",
+      "relationship": "TRANSIT_VIA",
+      "mode": "Inter-State Road Freight"
+    },
+    {
+      "source": "BRD-54842",
+      "target": "BW-COMP-53367",
+      "relationship": "CLEARANCE_TO",
+      "risk": "MEDIUM"
+    },
+    {
+      "source": "BW-COMP-53367",
+      "target": "BUYER-48181",
+      "relationship": "SUPPLIES_TO"
+    }
+  ]
+}

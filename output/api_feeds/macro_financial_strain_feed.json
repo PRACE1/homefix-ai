@@ -1,0 +1,22 @@
+[
+  {
+    "entity_id": "BW-VEN-001",
+    "entity_name": "Apex Medical Suppliers Proprietary Limited",
+    "invoicing_currency": "ZAR",
+    "revenue_currency": "BWP",
+    "fx_exposure_ratio": 0.85,
+    "hedging_status_proxy": "UNHEDGED_EXPOSED",
+    "margin_compression_risk": "HIGH",
+    "pula_depreciation_impact_pct": 4.8
+  },
+  {
+    "entity_id": "BW-VEN-002",
+    "entity_name": "Pula Energy Holdings Proprietary Limited",
+    "invoicing_currency": "USD",
+    "revenue_currency": "BWP",
+    "fx_exposure_ratio": 0.65,
+    "hedging_status_proxy": "PARTIALLY_HEDGED",
+    "margin_compression_risk": "MEDIUM",
+    "pula_depreciation_impact_pct": 3.1
+  }
+]

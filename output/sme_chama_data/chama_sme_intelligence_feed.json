@@ -1,0 +1,63 @@
+[
+  {
+    "entity_id": "CHAMA-BW-091",
+    "entity_name": "Gaborone West Women Traders Cooperative",
+    "entity_type": "INFORMAL_CHAMA_SYNDICATE",
+    "jurisdiction": "BW",
+    "sector": "RETAIL_IMPORT",
+    "micro_liquidity_bwp": 120000.0,
+    "active_credit_exposure_bwp": 85000.0,
+    "member_count": 24,
+    "primary_settlement_bank": "First National Bank Botswana",
+    "key_members": [
+      "Ketshepile M.",
+      "Lesego T.",
+      "Boitumelo K."
+    ],
+    "linked_businesses": [
+      "Gabs West General Dealer",
+      "Ketshepile Boutique"
+    ],
+    "risk_signal": "STABLE"
+  },
+  {
+    "entity_id": "CHAMA-BW-142",
+    "entity_name": "Francistown Logistics & Fleet Syndicate",
+    "entity_type": "INFORMAL_CHAMA_SYNDICATE",
+    "jurisdiction": "BW",
+    "sector": "TRANSPORT_LOGISTICS",
+    "micro_liquidity_bwp": 350000.0,
+    "active_credit_exposure_bwp": 280000.0,
+    "member_count": 14,
+    "primary_settlement_bank": "Absa Bank Botswana",
+    "key_members": [
+      "Kabelo N.",
+      "Thabo M."
+    ],
+    "linked_businesses": [
+      "North-Way Haulage Ltd",
+      "Francistown Spares"
+    ],
+    "risk_signal": "UNREGULATED_CREDIT_POOL"
+  },
+  {
+    "entity_id": "SME-DIR-881",
+    "entity_name": "Maun Safari Operators Support Group",
+    "entity_type": "INFORMAL_CHAMA_SYNDICATE",
+    "jurisdiction": "BW",
+    "sector": "TOURISM_SAFARI",
+    "micro_liquidity_bwp": 450000.0,
+    "active_credit_exposure_bwp": 190000.0,
+    "member_count": 18,
+    "primary_settlement_bank": "Stanbic Bank Botswana",
+    "key_members": [
+      "D. Venter",
+      "O. Molosiwa"
+    ],
+    "linked_businesses": [
+      "Okavango Delta Crafts",
+      "Maun Aviation Support"
+    ],
+    "risk_signal": "STABLE"
+  }
+]

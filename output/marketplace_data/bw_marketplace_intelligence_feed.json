@@ -1,0 +1,54 @@
+[
+  {
+    "entity_id": "BWOM-2026-9912",
+    "seller_name": "Apex Machinery & Fleet Sales",
+    "platform": "BW Online Mall",
+    "phone_contact": "+267 71 234 567",
+    "location": "Gaborone West Industrial, Botswana",
+    "category": "HEAVY_EQUIPMENT",
+    "asset_description": "Heavy Duty 50kVA Industrial Diesel Generator (Silent Pack)",
+    "price_bwp": 185000.0,
+    "inventory_signal": "IN_STOCK",
+    "cross_reference_query": "\"Apex Machinery & Fleet Sales\" OR \"+267 71 234 567\"",
+    "informal_market_risk_flag": "STANDARD_RETAIL"
+  },
+  {
+    "entity_id": "BWOM-2026-8841",
+    "seller_name": "Kalahari Solar Solutions (Pty) Ltd",
+    "platform": "BW Online Mall",
+    "phone_contact": "+267 72 987 654",
+    "location": "Francistown Light Industrial, Botswana",
+    "category": "ENERGY_SOLAR",
+    "asset_description": "Commercial Solar Inverter & Lithium Battery Storage Pack 15kW",
+    "price_bwp": 95000.0,
+    "inventory_signal": "LIMITED_STOCK",
+    "cross_reference_query": "\"Kalahari Solar Solutions (Pty) Ltd\" OR \"+267 72 987 654\"",
+    "informal_market_risk_flag": "STANDARD_RETAIL"
+  },
+  {
+    "entity_id": "SKY-BW-7712",
+    "seller_name": "Pandamatenga Agro Suppliers",
+    "platform": "Skymart BW",
+    "phone_contact": "+267 73 111 222",
+    "location": "Pandamatenga / Kasane, Botswana",
+    "category": "AGRICULTURE",
+    "asset_description": "Bulk Maize & Feed Grain (25 Ton Truck Load)",
+    "price_bwp": 140000.0,
+    "inventory_signal": "PRE_ORDER",
+    "cross_reference_query": "\"Pandamatenga Agro Suppliers\" OR \"+267 73 111 222\"",
+    "informal_market_risk_flag": "STANDARD_RETAIL"
+  },
+  {
+    "entity_id": "BWOM-2026-4410",
+    "seller_name": "Gabs Auto Imports t/a Apex Fleet",
+    "platform": "BW Online Mall",
+    "phone_contact": "+267 74 555 444",
+    "location": "Tlokweng, Botswana",
+    "category": "VEHICLES_FLEET",
+    "asset_description": "Toyota Hilux GD-6 2.8 4x4 Fleet Vehicles (Ex-Tender Stock)",
+    "price_bwp": 320000.0,
+    "inventory_signal": "IN_STOCK",
+    "cross_reference_query": "\"Gabs Auto Imports t/a Apex Fleet\" OR \"+267 74 555 444\"",
+    "informal_market_risk_flag": "HIGH_VALUE_EX_TENDER_STOCK"
+  }
+]
